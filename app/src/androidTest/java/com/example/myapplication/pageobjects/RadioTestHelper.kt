@@ -9,9 +9,8 @@ import androidx.test.uiautomator.UiDevice
 import androidx.test.uiautomator.Until
 
 /**
- * Page object za Radio aplikaciju.
- * Resource ID-jevi su DUMMY - zamijeniti stvarnim nakon
- * 'adb shell uiautomator dump' na konkretnom emulatoru.
+ * Resource ID-jeve zamijeniti na novom testu
+ * 'adb shell uiautomator dump' u konzoli na konkretmo ekranu emulatora.
  */
 class RadioTestHelper(private val device: UiDevice) {
 
