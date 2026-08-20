@@ -8,6 +8,8 @@
         android:name="android.software.car.templates_host"
         android:required="true" />
 
+    <uses-permission android:name="androidx.car.app.MAP_TEMPLATES" />
+
     <application
         android:allowBackup="true"
         android:icon="@mipmap/ic_launcher"

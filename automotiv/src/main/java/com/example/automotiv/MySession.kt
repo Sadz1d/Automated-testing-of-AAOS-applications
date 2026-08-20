@@ -11,6 +11,6 @@ import androidx.car.app.Session
 class MySession : Session() {
 
     override fun onCreateScreen(intent: Intent): Screen {
-        return StartScreen(carContext)
+        return PoiListScreen(carContext)
     }
 }
