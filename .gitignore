@@ -13,3 +13,5 @@
 .externalNativeBuild
 .cxx
 local.properties
+/package_dump.txt
+/window_dump.xml
